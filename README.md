@@ -175,7 +175,7 @@ paso con el que se montó, panel por panel, está en
 |---|---|
 | **Presentación en la web** | [www.teachcash.es/presentacion](https://www.teachcash.es/presentacion). Está hecha con las mismas piezas del juego, con sus animaciones. Se pasa con las flechas y **F** la pone a pantalla completa |
 | **Presentación en Google Slides** | [Abrir la presentación](https://docs.google.com/presentation/d/1fgsaO5C3leoC9E_JZaVcdHqoboAiZN6i/edit?usp=sharing) |
-| **Vídeo explicativo** | _enlace pendiente_ |
+| **Vídeo explicativo** | [Abrir el video](https://drive.google.com/file/d/1fmAgPYBF8jV7_JGq94mCmoASZmYnfqNH/view?usp=drive_link) |
 | **Repositorio** | [github.com/joseRecatalaa/TeachCash](https://github.com/joseRecatalaa/TeachCash) |
 
 ---
